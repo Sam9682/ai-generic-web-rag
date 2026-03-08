@@ -77,6 +77,7 @@ Implementation follows a bottom-up approach: infrastructure and data layer first
 
 - [x] 5. Implement Embedding Service component
   - [x] 5.1 Create EmbeddingService class with BGE-M3 model loading
+  - [x] 5.1 Create EmbeddingService class with BGE-M3 model loading
     - Initialize model with caching and device selection (CPU/GPU)
     - Implement model loading with error handling
     - Add configuration for model parameters
@@ -534,7 +535,7 @@ Implementation follows a bottom-up approach: infrastructure and data layer first
     - Provide troubleshooting tips
     - _Requirements: 16.1, 16.4_
 
-- [-] 23. Final integration testing and validation
+- [x] 23. Final integration testing and validation
   - [ ]* 23.1 Run end-to-end integration tests
     - Test complete document ingestion to query flow
     - Test conversation context across multiple queries
@@ -542,18 +543,18 @@ Implementation follows a bottom-up approach: infrastructure and data layer first
     - Test performance under load
     - _Requirements: All requirements_
 
-  - [-] 23.2 Validate all correctness properties
+  - [x] 23.2 Validate all correctness properties
     - Verify all 21 correctness properties hold
     - Run property-based tests with large input ranges
     - _Requirements: All requirements_
 
-  - [ ] 23.3 Performance testing and optimization
+  - [x] 23.3 Performance testing and optimization
     - Measure query latency and throughput
     - Verify vector search performance targets
     - Test with 100K+ chunks
     - _Requirements: 14.1, 14.2, 14.3, 14.5_
 
-- [ ] 24. Final checkpoint - System ready for deployment
+- [x] 24. Final checkpoint - System ready for deployment
   - Ensure all tests pass, ask the user if questions arise.
 
 ## Notes
